@@ -5,7 +5,6 @@ class ListsController < ApplicationController
 
   def show
     @list = List.find(params[:id])
-    @bookmark = Bookmark.new
   end
 
   def new
@@ -15,10 +14,16 @@ class ListsController < ApplicationController
   def create
     @list = List.new(list_params)
     if @list.save
-      redirect_to list_path(@list), notice: "Liste créée avec succès."
+      redirect_to @list, notice: "Liste créée avec succès."
     else
       render :new, status: :unprocessable_entity
     end
+  end
+
+  def destroy
+  @list = List.find(params[:id])
+  @list.destroy
+  redirect_to lists_path, notice: "Liste supprimée."
   end
 
   private

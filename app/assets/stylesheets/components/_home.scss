@@ -1,0 +1,81 @@
+.home-banner {
+  height: 350px;
+  background-image: url("https://tse4.mm.bing.net/th/id/OIP._a548xOPUYgD4Px42m9fDwHaE5?pid=Api&h=220&P=0.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  border-bottom: 4px solid #b30000;
+}
+
+.banner-overlay {
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6));
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.banner-overlay h1 {
+  font-size: 42px;
+  font-weight: 700;
+}
+
+.banner-overlay h2 {
+  font-size: 28px;
+  margin-top: 10px;
+  opacity: 0.9;
+}
+
+/* GRID DES LISTES */
+.lists-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.list-card {
+  background: #111;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  transition: transform 0.2s ease;
+  text-align: center;
+}
+
+.list-card:hover {
+  transform: translateY(-6px);
+}
+
+.list-card-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.list-card-placeholder {
+  width: 100%;
+  height: 180px;
+  background: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #aaa;
+}
+
+.list-card h3 {
+  margin: 16px 0;
+  font-size: 20px;
+}
+
+.list-card h3 a {
+  color: white;
+  text-decoration: none;
+}
+
+.list-card h3 a:hover {
+  color: #ff4444;
+}

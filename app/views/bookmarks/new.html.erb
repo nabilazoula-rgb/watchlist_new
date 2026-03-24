@@ -3,15 +3,14 @@
 
   <%= simple_form_for [@list, @bookmark] do |f| %>
     <%= f.input :movie_id,
-      collection: Movie.all,
-      label_method: :title,
-      value_method: :id,
-      label: "Film" %>
+                collection: Movie.all,
+                label: "Choisir un film",
+                prompt: "Sélectionne un film" %>
 
     <%= f.input :comment, label: "Commentaire" %>
 
     <%= f.submit "Ajouter", class: "btn btn-primary" %>
   <% end %>
 
-  <%= link_to "Retour", list_path(@list), class: "btn btn-link mt-3" %>
+  <%= link_to "Retour", list_path(@list), class: "btn btn-secondary mt-3" %>
 </div>

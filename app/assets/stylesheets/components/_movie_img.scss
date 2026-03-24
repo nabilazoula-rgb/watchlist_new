@@ -1,0 +1,6 @@
+.movie-img {
+  width: 120px;      /* tu peux mettre 100px, 150px… */
+  height: 180px;     /* fixe un ratio d’affiche cinéma */
+  object-fit: cover;
+  border-radius: 8px;
+}

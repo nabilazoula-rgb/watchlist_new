@@ -7,7 +7,12 @@
 #   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
 #     MovieGenre.find_or_create_by!(name: genre_name)
 #   end
+# db/seeds.rb
+
+puts "Cleaning database..."
 Movie.destroy_all
+
+puts "Creating movies..."
 
 Movie.create!(
   title: "Wonder Woman 1984",
@@ -36,3 +41,5 @@ Movie.create!(
   poster_url: "https://image.tmdb.org/t/p/original/MvYpKlpFukTivnlBhizGbkAe3v.jpg",
   rating: 7.0
 )
+
+puts "Movies created!"
